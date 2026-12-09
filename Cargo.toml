@@ -35,7 +35,7 @@ libc = "0.2.191"
 listeners = "0.6.1"
 # Test-only: validates the shipped profile example against the emitted schema. No remote
 # reference resolution (default features off).
-jsonschema = { version = "0.59.0", default-features = false }
+jsonschema = { version = "0.64.1", default-features = false }
 # Test-only self-signed certificates for the TLS fixture.
 rcgen = { version = "0.14.10", default-features = false, features = ["ring"] }
 # kill(2) with typed errno and a positive-only PID type (process groups need a separate call).
@@ -58,13 +58,13 @@ serde = { version = "1.0.229", features = ["derive"] }
 sha2 = { version = "0.11.1", default-features = false }
 serde_json = "1.0.154"
 # Native menu-bar icon and its menu (S08); macOS only in v1, so no GTK/appindicator features.
-tray-icon = { version = "0.26.1", default-features = false }
+tray-icon = { version = "0.27.0", default-features = false }
 # The tray's menu and the window's app menu; the same version tray-icon re-exports.
-muda = { version = "0.21.2", default-features = false }
+muda = { version = "0.22.0", default-features = false }
 # Main-thread event loop for the tray and the dashboard window (raw-window-handle 0.6 for wry).
-tao = { version = "0.37.1", default-features = false, features = ["rwh_06"] }
+tao = { version = "0.38.0", default-features = false, features = ["rwh_06"] }
 # The dashboard window's WKWebView (`kosse window`); no Linux webview features.
-wry = { version = "0.57.0", default-features = false }
+wry = { version = "0.58.2", default-features = false }
 # Bringing the dashboard window forward (NSRunningApplication activation, macOS 14 cooperative
 # activation). Both already in the graph through tao, wry and tray-icon; safe bindings only.
 objc2 = "0.6.5"
@@ -104,7 +104,7 @@ objc2-web-kit = { version = "0.3.2", default-features = false, features = [
 # Decodes the embedded tray template PNGs. Already in the graph through muda.
 png = "0.18.1"
 # Process metadata only: no disk/network/component/user-database probing.
-sysinfo = { version = "0.39.6", default-features = false, features = ["system"] }
+sysinfo = { version = "0.40.5", default-features = false, features = ["system"] }
 tempfile = "3.27.0"
 thiserror = "2.0.21"
 tokio = { version = "1.54.1", features = [
